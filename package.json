@@ -1,0 +1,13 @@
+{
+  "name": "pulsetrade-fx",
+  "version": "1.0.0",
+  "description": "Forex & Market Analysis Signal App",
+  "scripts": {
+    "build": "echo 'Static web assets ready in www/'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  }
+}

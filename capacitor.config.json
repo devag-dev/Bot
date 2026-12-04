@@ -1,0 +1,6 @@
+{
+  "appId": "com.pulsetrade.fxsignals",
+  "appName": "PulseTrade FX",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
